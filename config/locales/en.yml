@@ -1,0 +1,5 @@
+en:
+  weather:
+    temperature:
+      below_zero: "%{degrees} degrees Celcius below zero"
+      default: "%{degrees} degrees Celsius"
